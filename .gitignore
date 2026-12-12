@@ -1,0 +1,46 @@
+# Python environments and bytecode
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test, type-checker, and tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.cache/
+*.cache
+
+# Ultralytics training, validation, prediction, and snapshot outputs
+runs/
+
+# Dataset payloads and metadata are kept locally and obtained separately
+dataset/
+
+# Downloaded pretrained starting checkpoint (Ultralytics can fetch it as needed)
+/yolov8n.pt
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+~$*
+
+# Operating-system and IDE-local files
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.suo
+*.user
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/shelf/
+.idea/httpRequests/
+.vscode/*.log
+.vscode/.ropeproject/
